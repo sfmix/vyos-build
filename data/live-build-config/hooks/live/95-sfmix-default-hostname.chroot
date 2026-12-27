@@ -1,0 +1,6 @@
+#!/bin/sh
+# Give unconfigured systems the host name "gw.site" instead of "vyos".
+set -e
+CONFIG=/usr/share/vyos/config.boot.default
+sed -i -E 's/^( *host-name )"?vyos"?$/\1"gw.site"/' "$CONFIG"
+grep -q 'host-name "gw.site"' "$CONFIG" || { echo "E: no default host-name found in $CONFIG"; exit 1; }
