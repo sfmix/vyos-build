@@ -35,6 +35,7 @@ of them should conflict in a rebase.
 | 1.5-sfmix-2 | `e490a329` | `67f8d13f` | 6.6.41 | 9.1.1 | Confirmed by version.json |
 | 1.5-sfmix-3 | `d1f6acb8` | `b8f99c75` | 6.6.79 | 10.2.1 | Confirmed by version.json |
 | 1.5-sfmix-4 | `dac7bbee` | `315c1dfc` | 6.6.108 | 10.2.4 | Confirmed by version.json |
+| 1.5-sfmix-5 | `1c79c006` | `3ba8b0ca` | 6.18.70 | 10.7.1 | Confirmed by provenance.txt |
 
 Old branch tips with no confirmed release are kept as `sfmix-archive/<date>` tags.
 
